@@ -55,13 +55,3 @@ It simulates an agentic AI system with three agents (Monitoring, Predictive Main
 4. Add secure storage for API keys and credentials (do NOT hard-code). Follow IBM best practices.
 5. Update `README.md` and `sample_config.json` with any environment variables needed.
 
-## Notes & Limitations
-- This POC is intentionally self-contained and offline-friendly to allow quick demonstration without external services.
-- For real submissions, ensure you follow IBM's terms of service and **do not include any sensitive client data**.
-- The code is for demonstration only and omits production concerns (auth, scaling, persistence).
-
----
-Good luck with the hackathon! If you want, I can:
-- Add sample watsonx API call templates (commented) in the agent scripts.
-- Produce a short script that records the demo steps for your 3-minute video.
-- Convert this to a Docker-compose setup for easier deployment.
