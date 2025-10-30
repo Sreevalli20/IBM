@@ -1,0 +1,28 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>AIPIOMS - Dashboard (POC)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+      body{font-family:Arial,Helvetica,sans-serif;margin:20px}
+      .card{border:1px solid #ddd;padding:12px;border-radius:8px;margin-bottom:12px}
+      .sensor-grid{display:flex;gap:12px;flex-wrap:wrap}
+      .sensor{width:200px}
+      .alerts{color:#b00}
+    </style>
+  </head>
+  <body>
+    <h1>AIPIOMS — POC Dashboard</h1>
+    <div class="card">
+      <h3>Live Sensors</h3>
+      <div id="sensors" class="sensor-grid"></div>
+    </div>
+    <div class="card">
+      <h3>Agent Alerts / Tickets</h3>
+      <div id="alerts" class="alerts"></div>
+    </div>
+    <script src="/static/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,2 @@
+Flask==2.2.5
+watchdog==2.3.1

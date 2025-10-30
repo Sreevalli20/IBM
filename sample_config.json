@@ -1,0 +1,8 @@
+{
+  "thresholds": {
+    "vibration": 8.0,
+    "temperature": 60.0,
+    "energy": 200.0
+  },
+  "predictive_window": 6
+}
